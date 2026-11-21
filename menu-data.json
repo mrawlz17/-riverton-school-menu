@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-14T18:38:38.170Z",
-  "weekStart": "2026-11-16",
-  "weekEnd": "2026-11-20",
+  "generatedAt": "2026-11-21T19:55:59.336Z",
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-27",
   "source": {
     "district": "Riverton USD 404",
     "school": "Riverton Elementary School",
@@ -23,548 +23,76 @@
   },
   "breakfast": [
     {
-      "date": "2026-11-16",
-      "title": "Choice of",
-      "items": [
-        "Breakfast Entree",
-        "Choice of",
-        "Egg, Bacon, and Cheese Bagel",
-        "Or",
-        "Assorted Cereal + Cinnamon Toast",
-        "Fruit",
-        "Chilled Fruit",
-        "Fresh Fruit",
-        "Milk",
-        "1% Milk",
-        "Chocolate Milk"
-      ],
-      "sections": [
-        {
-          "category": "Breakfast Entree",
-          "items": [
-            "Choice of",
-            "Egg, Bacon, and Cheese Bagel",
-            "Or",
-            "Assorted Cereal + Cinnamon Toast"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Chilled Fruit",
-            "Fresh Fruit"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "1% Milk",
-            "Chocolate Milk"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-23",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     },
     {
-      "date": "2026-11-17",
-      "title": "Choice of",
-      "items": [
-        "Breakfast Entree",
-        "Choice of",
-        "Maple Bacon Sweet Roll",
-        "Or",
-        "Assorted Cereal + Yogurt",
-        "Fruit",
-        "Chilled Fruit",
-        "Assorted 100% Fruit Juice",
-        "Milk",
-        "1% Milk",
-        "Chocolate Milk"
-      ],
-      "sections": [
-        {
-          "category": "Breakfast Entree",
-          "items": [
-            "Choice of",
-            "Maple Bacon Sweet Roll",
-            "Or",
-            "Assorted Cereal + Yogurt"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Chilled Fruit",
-            "Assorted 100% Fruit Juice"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "1% Milk",
-            "Chocolate Milk"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-24",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     },
     {
-      "date": "2026-11-18",
-      "title": "Choice of",
-      "items": [
-        "Breakfast Entree",
-        "Choice of",
-        "Cheesy Ham and Egg Casserole + Toast w. Margarine",
-        "Or",
-        "Assorted Cereal + Toast w. Margarine Or",
-        "Waffles",
-        "Vegetables",
-        "Tater Tots",
-        "Fruit",
-        "Chilled Fruit",
-        "Milk",
-        "1% Milk",
-        "Chocolate Milk",
-        "Condiments",
-        "Jelly PC",
-        "Waffle/Pancake Toppings"
-      ],
-      "sections": [
-        {
-          "category": "Breakfast Entree",
-          "items": [
-            "Choice of",
-            "Cheesy Ham and Egg Casserole + Toast w. Margarine",
-            "Or",
-            "Assorted Cereal + Toast w. Margarine Or",
-            "Waffles"
-          ]
-        },
-        {
-          "category": "Vegetables",
-          "items": [
-            "Tater Tots"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Chilled Fruit"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "1% Milk",
-            "Chocolate Milk"
-          ]
-        },
-        {
-          "category": "Condiments",
-          "items": [
-            "Jelly PC",
-            "Waffle/Pancake Toppings"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-25",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     },
     {
-      "date": "2026-11-19",
-      "title": "Choice of",
-      "items": [
-        "Breakfast Entree",
-        "Choice of",
-        "Western Egg 'N' Bacon Sandwich",
-        "Or",
-        "Assorted Cereal + Muffin Square",
-        "Fruit",
-        "Chilled Fruit",
-        "Assorted 100% Fruit Juice",
-        "Milk",
-        "1% Milk",
-        "Chocolate Milk"
-      ],
-      "sections": [
-        {
-          "category": "Breakfast Entree",
-          "items": [
-            "Choice of",
-            "Western Egg 'N' Bacon Sandwich",
-            "Or",
-            "Assorted Cereal + Muffin Square"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Chilled Fruit",
-            "Assorted 100% Fruit Juice"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "1% Milk",
-            "Chocolate Milk"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-26",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     },
     {
-      "date": "2026-11-20",
-      "title": "Choice of",
-      "items": [
-        "Breakfast Entree",
-        "Choice of",
-        "Biscuits & Peppered Gravy + Sausage Patty",
-        "Assorted Cereal + Cinnamon Toast",
-        "Fruit",
-        "Chilled Fruit",
-        "Assorted 100% Fruit Juice",
-        "Milk",
-        "1% Milk",
-        "Chocolate Milk"
-      ],
-      "sections": [
-        {
-          "category": "Breakfast Entree",
-          "items": [
-            "Choice of",
-            "Biscuits & Peppered Gravy + Sausage Patty",
-            "Assorted Cereal + Cinnamon Toast"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Chilled Fruit",
-            "Assorted 100% Fruit Juice"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "1% Milk",
-            "Chocolate Milk"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-27",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     }
   ],
   "lunch": [
     {
-      "date": "2026-11-16",
-      "title": "*KANSAS* Bierock",
-      "items": [
-        "Lunch Entree",
-        "*KANSAS* Bierock",
-        "Corn Dog",
-        "Pizza Munchable",
-        "Vegetables",
-        "Fresh Garden Salad",
-        "French Fries",
-        "Fruit",
-        "Fresh Fruit",
-        "Chilled Fruit",
-        "Milk",
-        "1% Milk",
-        "Chocolate Milk",
-        "Condiments",
-        "Ketchup"
-      ],
-      "sections": [
-        {
-          "category": "Lunch Entree",
-          "items": [
-            "*KANSAS* Bierock",
-            "Corn Dog",
-            "Pizza Munchable"
-          ]
-        },
-        {
-          "category": "Vegetables",
-          "items": [
-            "Fresh Garden Salad",
-            "French Fries"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Fresh Fruit",
-            "Chilled Fruit"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "1% Milk",
-            "Chocolate Milk"
-          ]
-        },
-        {
-          "category": "Condiments",
-          "items": [
-            "Ketchup"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-23",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     },
     {
-      "date": "2026-11-17",
-      "title": "Crispito w. Nachos",
-      "items": [
-        "Lunch Entree",
-        "Crispito w. Nachos",
-        "Tenders w. Garlic Toast",
-        "Nacho Munchable",
-        "Vegetables",
-        "Fresh Garden Salad",
-        "Baked Beans",
-        "Fruit",
-        "Fresh Fruit",
-        "Chilled Fruit",
-        "Milk",
-        "Chocolate Milk",
-        "1% Milk",
-        "Condiments",
-        "Condiments - Breaded Chicken"
-      ],
-      "sections": [
-        {
-          "category": "Lunch Entree",
-          "items": [
-            "Crispito w. Nachos",
-            "Tenders w. Garlic Toast",
-            "Nacho Munchable"
-          ]
-        },
-        {
-          "category": "Vegetables",
-          "items": [
-            "Fresh Garden Salad",
-            "Baked Beans"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Fresh Fruit",
-            "Chilled Fruit"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "Chocolate Milk",
-            "1% Milk"
-          ]
-        },
-        {
-          "category": "Condiments",
-          "items": [
-            "Condiments - Breaded Chicken"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-24",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     },
     {
-      "date": "2026-11-18",
-      "title": "Chicken Patty + Hot Roll",
-      "items": [
-        "Lunch Entree",
-        "Chicken Patty + Hot Roll",
-        "Roast Turkey + Hot Roll",
-        "Peanut Butter and Jelly Sandwich + Yogurt",
-        "Vegetables",
-        "Mashed Potatoes",
-        "Green Beans",
-        "Fruit",
-        "Fresh Fruit",
-        "Chilled Fruit",
-        "Desserts",
-        "Pumpkin Bar",
-        "Milk",
-        "Chocolate Milk",
-        "1% Milk",
-        "Condiments",
-        "Gravy",
-        "Ketchup",
-        "BBQ Sauce"
-      ],
-      "sections": [
-        {
-          "category": "Lunch Entree",
-          "items": [
-            "Chicken Patty + Hot Roll",
-            "Roast Turkey + Hot Roll",
-            "Peanut Butter and Jelly Sandwich + Yogurt"
-          ]
-        },
-        {
-          "category": "Vegetables",
-          "items": [
-            "Mashed Potatoes",
-            "Green Beans"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Fresh Fruit",
-            "Chilled Fruit"
-          ]
-        },
-        {
-          "category": "Desserts",
-          "items": [
-            "Pumpkin Bar"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "Chocolate Milk",
-            "1% Milk"
-          ]
-        },
-        {
-          "category": "Condiments",
-          "items": [
-            "Gravy",
-            "Ketchup",
-            "BBQ Sauce"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-25",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     },
     {
-      "date": "2026-11-19",
-      "title": "Cheeseburger",
-      "items": [
-        "Lunch Entree",
-        "Cheeseburger",
-        "*ARKANSAS* Queso Smothered Chicken and Rice",
-        "Turkey Club Sub",
-        "Vegetables",
-        "Fresh Garden Salad",
-        "Cheesy Cauliflower Popcorn",
-        "Fruit",
-        "Fresh Fruit",
-        "Chilled Fruit",
-        "Milk",
-        "1% Milk",
-        "Chocolate Milk",
-        "Condiments",
-        "Cold Sandwich Condiments",
-        "Burger/Chicken Sandwich Condiments"
-      ],
-      "sections": [
-        {
-          "category": "Lunch Entree",
-          "items": [
-            "Cheeseburger",
-            "*ARKANSAS* Queso Smothered Chicken and Rice",
-            "Turkey Club Sub"
-          ]
-        },
-        {
-          "category": "Vegetables",
-          "items": [
-            "Fresh Garden Salad",
-            "Cheesy Cauliflower Popcorn"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Fresh Fruit",
-            "Chilled Fruit"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "1% Milk",
-            "Chocolate Milk"
-          ]
-        },
-        {
-          "category": "Condiments",
-          "items": [
-            "Cold Sandwich Condiments",
-            "Burger/Chicken Sandwich Condiments"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-26",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     },
     {
-      "date": "2026-11-20",
-      "title": "Sausage Pizza",
-      "items": [
-        "Lunch Entree",
-        "Sausage Pizza",
-        "BBQ Bacon Wrapped Hot Dog",
-        "Popcorn Chicken Munchable",
-        "Vegetables",
-        "Fresh Garden Salad",
-        "Baby Carrots",
-        "Fruit",
-        "Fresh Fruit",
-        "Chilled Fruit",
-        "Milk",
-        "Chocolate Milk",
-        "1% Milk",
-        "Condiments",
-        "Ranch Dressing",
-        "Hot Dog Condiments"
-      ],
-      "sections": [
-        {
-          "category": "Lunch Entree",
-          "items": [
-            "Sausage Pizza",
-            "BBQ Bacon Wrapped Hot Dog",
-            "Popcorn Chicken Munchable"
-          ]
-        },
-        {
-          "category": "Vegetables",
-          "items": [
-            "Fresh Garden Salad",
-            "Baby Carrots"
-          ]
-        },
-        {
-          "category": "Fruit",
-          "items": [
-            "Fresh Fruit",
-            "Chilled Fruit"
-          ]
-        },
-        {
-          "category": "Milk",
-          "items": [
-            "Chocolate Milk",
-            "1% Milk"
-          ]
-        },
-        {
-          "category": "Condiments",
-          "items": [
-            "Ranch Dressing",
-            "Hot Dog Condiments"
-          ]
-        }
-      ],
-      "note": null
+      "date": "2026-11-27",
+      "title": "No School",
+      "items": [],
+      "sections": [],
+      "note": "No School"
     }
   ],
   "sync": {
